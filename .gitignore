@@ -7,3 +7,5 @@ data/
 models/
 .env
 *.egg-info/
+# Generated booking tickets contain pilgrim names
+tickets/

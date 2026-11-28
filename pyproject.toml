@@ -12,13 +12,15 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=7"]
+agent = ["anthropic>=2.14"]
 
 [project.scripts]
 ticket-estimator = "ticket_estimator.cli:main"
+ttd-agent = "ttd_agent.cli:main"
 
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-packages = ["ticket_estimator"]
+packages = ["ticket_estimator", "ttd_agent"]
